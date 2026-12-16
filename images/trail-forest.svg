@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Forest trail at the ridge">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3ecdf"/>
+      <stop offset="1" stop-color="#f2f0d8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fc2a4"/>
+      <stop offset="1" stop-color="#38664c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#sky)"/>
+  <circle cx="640" cy="120" r="58" fill="#f5d78f" opacity="0.92"/>
+  <path d="M0 300 L150 190 L300 300 Z" fill="#2f5a3f" opacity="0.85"/>
+  <path d="M230 300 L390 160 L560 300 Z" fill="#2f5a3f" opacity="0.65"/>
+  <path d="M480 300 L620 200 L800 300 Z" fill="#2f5a3f" opacity="0.8"/>
+  <rect y="300" width="800" height="220" fill="url(#water)"/>
+  <g stroke="#ffffff" stroke-opacity="0.35" stroke-width="3">
+    <line x1="60" y1="350" x2="260" y2="350"/>
+    <line x1="380" y1="390" x2="700" y2="390"/>
+    <line x1="150" y1="430" x2="520" y2="430"/>
+    <line x1="560" y1="470" x2="740" y2="470"/>
+  </g>
+  <path d="M0 470 Q220 400 400 470 T800 470 L800 520 L0 520 Z" fill="#274d36"/><circle cx="150" cy="240" r="34" fill="#2f5a3f"/><circle cx="190" cy="215" r="26" fill="#3b6b4c"/>
+</svg>

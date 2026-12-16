@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a reservation at Kestrel Cove with an in-browser validated form.">
+  <title>Booking | Kestrel Cove Lakeside Resort</title>
+  <!-- Page: booking | ITC 2400 Signature Project | Author: Zirun Zhou -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared site header: brand mark and six-page primary navigation -->
+  <header class="site-header">
+    <p class="brand">
+      <a class="brand-link" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="Kestrel Cove resort logo" width="42" height="42"></a>
+      Kestrel Cove
+    </p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="accommodations.html">Accommodations</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html" aria-current="page">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Request a reservation -->
+    <section class="page-section">
+      <h1>Request a reservation</h1>
+      <p class="section-lead">Send this form and a reservations specialist will confirm
+      availability within one business day. Nothing is charged until you approve the
+      confirmation by phone or email.</p>
+
+      <form id="booking-form" class="form-panel" data-validate action="#" method="post" novalidate>
+        <!-- Live region: validation feedback is written here by js/validate.js -->
+        <p class="form-message is-hidden" role="status" tabindex="-1"></p>
+
+        <fieldset>
+          <legend>Guest details</legend>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required data-label="Full name"
+                     autocomplete="name" placeholder="Avery Harlow">
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required data-label="Email address"
+                     autocomplete="email" placeholder="avery@example.com">
+              <span class="hint">Confirmation is sent to this address.</span>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" required data-label="Phone number"
+                     autocomplete="tel" placeholder="(207) 555-0117">
+            </div>
+            <div class="field">
+              <label for="guests">Number of guests</label>
+              <select id="guests" name="guests" required data-label="Number of guests">
+                <option value="">Please choose</option>
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 or more guests</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Stay dates and room</legend>
+          <div class="field-row">
+            <div class="field">
+              <label for="checkin">Check-in date</label>
+              <input type="date" id="checkin" name="checkin" required data-label="Check-in date">
+            </div>
+            <div class="field">
+              <label for="checkout">Check-out date</label>
+              <input type="date" id="checkout" name="checkout" required data-label="Check-out date">
+              <span class="hint">Check-out must be later than check-in.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="room">Room type</label>
+            <select id="room" name="room" required data-label="Room type">
+              <option value="">Please choose</option>
+              <option value="trailside">Trailside Room</option>
+              <option value="cedar">Cedar Cabin</option>
+              <option value="boathouse">Boathouse Loft</option>
+              <option value="family">Family Suite</option>
+              <option value="covehouse">Cove House</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Final details</legend>
+          <div class="field">
+            <label for="notes">Anything we should know?</label>
+            <textarea id="notes" name="notes" rows="4"
+                      placeholder="Allergies, accessibility needs, arriving after 10 p.m."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="agree">
+              <input type="checkbox" id="agree" name="agree" required data-label="the cancellation policy">
+              I have read the cancellation policy on the contact page.
+            </label>
+          </div>
+        </fieldset>
+
+        <p><button class="button" type="submit">Send reservation request</button></p>
+        <p class="hint">Fields are checked in the browser before the form is accepted.</p>
+      </form>
+    </section>
+
+    <!-- Section 2: Before you book -->
+    <section class="page-section">
+      <h2>Before you book</h2>
+      <ul class="feature-row">
+        <li class="feature-card">
+          <h3>Two-night minimum</h3>
+          <p>Friday and Saturday arrivals require two nights in summer. Single nights
+          open up within fourteen days of arrival.</p>
+        </li>
+        <li class="feature-card">
+          <h3>Deposit</h3>
+          <p>One night is charged at confirmation. The balance is due at check-in.</p>
+        </li>
+        <li class="feature-card">
+          <h3>Cancellation</h3>
+          <p>Cancel seven days or more before arrival for a full refund of the deposit.
+          Inside seven days the deposit is held for one year.</p>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Shared site footer: resort contact details, front desk hours, quick links -->
+  <footer class="site-footer">
+    <!-- Footer column: Visit us -->
+    <section>
+      <h2>Visit us</h2>
+      <address>
+        Kestrel Cove Lakeside Resort<br>
+        1480 Ridgeline Road<br>
+        Bluewater Bay, ME 04609<br>
+        <a href="tel:+12075550142">(207) 555-0142</a>
+      </address>
+    </section>
+    <!-- Footer column: Front desk hours -->
+    <section>
+      <h2>Front desk hours</h2>
+      <p>Sunday to Thursday: 7:00 a.m. to 10:00 p.m.<br>
+      Friday and Saturday: 7:00 a.m. to midnight</p>
+    </section>
+    <!-- Footer column: Quick links -->
+    <section>
+      <h2>Quick links</h2>
+      <ul>
+        <li><a href="booking.html">Request a reservation</a></li>
+        <li><a href="activities.html">Seasonal activities</a></li>
+        <li><a href="contact.html">Contact guest services</a></li>
+      </ul>
+    </section>
+    <p class="copyright">Copyright 2026 Kestrel Cove Lakeside Resort. Course project for ITC 2400.</p>
+  </footer>
+  <script src="js/validate.js"></script>
+</body>
+</html>

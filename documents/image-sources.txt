@@ -1,0 +1,55 @@
+KESTREL COVE LAKESIDE RESORT - IMAGE SOURCE AND LICENSING LIST
+ITC 2400 Signature Project - Zirun Zhou
+Submitted to Canvas with the site files in documents/image-sources.txt
+
+1. ORIGIN AND LICENSING STATEMENT
+The eight files in images/ were produced by an AI assistant (Marvis, a desktop agent
+running a large language model) working under my direction. I set the subject, the
+palette and the composition of each scene, reviewed every draft, and sent back the
+ones that did not fit the site. Nothing in this folder is a stock photograph, an icon
+pack or a downloaded file, and no third-party licence has to be cleared. Because the
+artwork is machine generated, I make no copyright claim over it: it is used in this
+course project only and no attribution is owed to any other party. This section
+replaces an earlier draft that described the illustrations as drawn by hand; that
+wording was inaccurate and is corrected here.
+
+2. FILE-BY-FILE LIST
+File                       Source        Licence           Where it appears
+----------------------------------------------------------------------------------------
+images/logo-mark.svg       AI-generated  Project use only  header of all six pages, gallery.html
+images/lake-dawn.svg       AI-generated  Project use only  index.html hero, gallery.html, activities.html
+images/lakeside-cabin.svg  AI-generated  Project use only  index.html, accommodations.html, gallery.html, activities.html
+images/family-suite.svg    AI-generated  Project use only  index.html, accommodations.html, gallery.html
+images/pier-night.svg      AI-generated  Project use only  index.html, accommodations.html, gallery.html, activities.html
+images/trail-forest.svg    AI-generated  Project use only  accommodations.html, activities.html, gallery.html
+images/sunset-deck.svg     AI-generated  Project use only  accommodations.html, activities.html, gallery.html
+images/paddle-boards.svg   AI-generated  Project use only  activities.html, gallery.html
+
+3. ALTERNATIVE TEXT
+Every <img> element carries a descriptive alt attribute that states what the
+drawing shows rather than repeating a filename, for example
+alt="Lantern-lit pier at night with mooring posts" and
+alt="Two-bedroom family suite with a balcony over the water".
+The logo image uses alt="Kestrel Cove resort logo". Decorative styling is done in
+CSS, so no image is used purely as a background.
+
+4. AUDIO
+audio/cove-ambience.wav was produced the same way. The assistant wrote a short Python
+script that generated a 12-second monophonic waveform from filtered noise and two
+modulated tones. It is not a recording and it contains no existing piece of music or
+sound library. Used in this course project only, on the same terms as the artwork.
+
+5. VIDEO
+video/cove-tour.mp4 was assembled for this project from four of the SVG files listed
+above (lake-dawn, lakeside-cabin, pier-night, sunset-deck). Each illustration was
+rendered to a 960x540 frame by the assistant (headless Edge screenshots), and the
+frames were joined with a slow zoom and a short cross-fade using ffmpeg. The clip
+contains no footage, photograph or music from any other source, and it carries no
+audio track. Used in this course project only, on the same terms as the artwork it is
+built from.
+
+6. TEXT AND DATA
+All room names, prices, schedules, addresses and guest quotes describe a fictional
+resort. The wording was drafted by the assistant and edited by me; the numbers,
+room mix and schedule were set by me. "Bluewater Bay, ME 04609" and the phone number
+(207) 555-0142 are invented placeholders, not real businesses or people.

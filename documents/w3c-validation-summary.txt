@@ -1,0 +1,15 @@
+W3C Nu validation summary -- Kestrel Cove (ITC 2400 Signature Project)
+Checked: 2026-12-17 (UTC+8)
+Endpoint: https://validator.w3.org/nu/?out=json (each page posted as a full document)
+
+Document                          Errors  Warnings
+index.html                             0         0
+accommodations.html                    0         0
+activities.html                        0         0
+gallery.html                           0         0
+booking.html                           0         0
+contact.html                           0         0
+Kestrel_Cove_AllPages.html             0         0
+
+Every one of the six pages, and the optional single-file preview, returned no error and
+no warning messages.

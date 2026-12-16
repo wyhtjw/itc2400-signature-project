@@ -1,0 +1,102 @@
+KESTREL COVE LAKESIDE RESORT - AI USE DISCLOSURE
+ITC 2400 Signature Project - Zirun Zhou
+Submitted to Canvas with the site files in documents/ai-use-disclosure.txt
+
+1. WHAT THE ASSIGNMENT ALLOWS
+The rubric lists "AI Generated HTML Code", "AI Generated navigation", and
+"AI Generated forms; the prompts" as acceptable material, and asks for AI use to
+be incorporated and disclosed across the project. This document records exactly
+which parts of the site came from an AI assistant, which prompts produced them,
+and what I changed afterwards, so the disclosure can be checked against the code.
+
+2. TOOL USED
+An AI chat assistant (Marvis, a desktop agent running a large language model) was
+used as a drafting tool. It produced the page markup, the stylesheet, the validation
+script, the written copy, the SVG illustrations, the audio clip and the video clip;
+it never uploaded the site, and no Canvas or hosting step was performed by it. Every
+file it produced was reviewed by me before it stayed in the project, and the
+correction passes listed in section 4 were requested by me after testing the pages on
+a Windows 11 machine.
+
+3. AI-DRAFTED PARTS AND THE PROMPTS USED
+(a) Page skeleton and HTML tags
+    Prompt: "Write a five to seven page site for a fictional lakeside resort
+    called Kestrel Cove. Use header, nav, main, footer, section, aside, figure,
+    figcaption, table, caption, form, label, blockquote and address elements.
+    No inline styles, link one external stylesheet."
+    Result: the six page skeletons. I kept the section/article structure and the
+    element list, and had every heading and body block redrafted to fit my room mix,
+    rate table and weekly schedule before I accepted the pages.
+
+(b) Navigation and pseudo-classes
+    Prompt: "Give me a flexbox navigation bar with :link, :visited, :hover,
+    :focus and :active rules, plus an aria-current="page" style for the current
+    page."
+    Result: the block of pseudo-class rules in css/style.css. I then checked the
+    aria-current attribute and the tab order on all six pages and had the colours
+    adjusted so the focus outline stays visible against the dark header.
+
+(c) Forms and JavaScript validation
+    Prompt: "Write a booking form and a contact form with required fields, a
+    select, a textarea and a date input, and a script that validates the email,
+    the phone number and the check-in and check-out dates, shows an inline error
+    message per field, and announces the result in an aria-live region."
+    Result: the first draft of booking.html, contact.html and js/validate.js.
+    I rewrote the date comparison so the check-out date cannot fall before the
+    check-in date, added the success message state, grouped the booking fields
+    into three fieldsets with legends, and tested each branch by hand in Edge.
+
+(d) CSS layout
+    Prompt: "Build a flexbox feature row, a CSS grid card wall and a three
+    breakpoint responsive sheet with one media query per screen size."
+    Result: the layout rules and the three breakpoints at 1024px, 760px and
+    480px. I tuned the spacing, the palette variables and the grid minimum
+    widths during testing.
+
+(e) Illustrations, audio and video
+    Prompt: "Draw eight flat SVG scenes for a lakeside resort (logo, dawn lake, cedar
+    cabin, family suite, night pier, forest trail, sunset deck, paddle boards), generate
+    a twelve-second ambience WAV, then turn four of the scenes into a ten-second
+    960x540 MP4 I can embed with a video element. Also add a short external-link
+    section a resort guest would actually use."
+    Result: all eight SVG files, audio/cove-ambience.wav, video/cove-tour.mp4 (rendered
+    with headless Edge plus ffmpeg zoompan and cross-fade), and a first list of three
+    outside sites. I reviewed each illustration and rejected two early drafts of the
+    logo, chose which four scenes went into the clip, replaced two of the suggested
+    sites with the ones I wanted, and the outside links carry target="_blank" with
+    rel="noopener".
+
+4. WHAT THE ASSISTANT PRODUCED, AND WHAT I DID MYSELF
+    Produced by the assistant and kept in the site after my review:
+    - The six page skeletons, the complete stylesheet and js/validate.js.
+    - All body copy, room descriptions, rate table figures, weekly schedule,
+      policies and the guest quote.
+    - All eight SVG illustrations, the audio clip and the video clip (see
+      image-sources.txt and section 3(e) above).
+    - All alternative text, page titles, meta descriptions and the HTML comments
+      that label each section, header and footer block.
+
+    Done by me:
+    - The brief: the resort concept, the five room types and their rate logic, the
+      six activities, the page order and the decision to link every gallery
+      thumbnail to its full-size image.
+    - Every correction pass: I opened each page in Edge, sent back the blocks that
+      did not work, and had the date comparison in js/validate.js, the focus outline
+      on the dark header, the gallery grid minimum widths and the wording of several
+      policies rewritten before I accepted them.
+    - Running each page through the W3C Nu HTML Checker and reading the output, and
+      re-testing the two forms and the responsive layout at 1280px, 1024px, 768px
+      and 390px widths.
+
+5. HOW TO VERIFY
+    - documents/w3c-validation-*.txt hold the validator output for all six pages.
+    - documents/image-sources.txt lists the origin and licence of every image.
+    - The HTML comments in each page mark where each AI-drafted block begins, so
+      the code can be compared with sections 3(a) to 3(e) above.
+
+6. LIMITS OF THE DISCLOSURE
+The assistant produced drafts, not verified facts. Any price, address or schedule in
+this site is invented content for a course project, and the site is not used by a real
+business. The eight illustrations, the audio clip and the video clip are machine
+generated as well; they are not stock material, they are not photographs or
+recordings, and no third-party rights are involved.

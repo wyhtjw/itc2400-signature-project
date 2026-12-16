@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phone, email, directions, and the cancellation policy for Kestrel Cove.">
+  <title>Contact | Kestrel Cove Lakeside Resort</title>
+  <!-- Page: contact | ITC 2400 Signature Project | Author: Zirun Zhou -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared site header: brand mark and six-page primary navigation -->
+  <header class="site-header">
+    <p class="brand">
+      <a class="brand-link" href="index.html"><img class="brand-mark" src="images/logo-mark.svg" alt="Kestrel Cove resort logo" width="42" height="42"></a>
+      Kestrel Cove
+    </p>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="accommodations.html">Accommodations</a></li>
+          <li><a href="activities.html">Activities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Contact guest services -->
+    <section class="page-section">
+      <h1>Contact guest services</h1>
+      <p class="section-lead">Questions about a reservation, a group stay, or the boat
+      house? Use the form below or call the front desk directly.</p>
+
+      <form id="contact-form" class="form-panel" data-validate action="#" method="post" novalidate>
+        <p class="form-message is-hidden" role="status" tabindex="-1"></p>
+
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required data-label="Full name"
+                     autocomplete="name" placeholder="Avery Harlow">
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required data-label="Email address"
+                     autocomplete="email" placeholder="avery@example.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">What is this about?</label>
+            <select id="topic" name="topic" required data-label="Topic">
+              <option value="">Please choose</option>
+              <option value="existing">An existing reservation</option>
+              <option value="group">A group or wedding stay</option>
+              <option value="access">Accessibility or dietary needs</option>
+              <option value="boat">Boats and lessons</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your message</legend>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required data-label="Message"
+                      placeholder="Tell us what you need and when you are arriving."></textarea>
+          </div>
+        </fieldset>
+
+        <p><button class="button" type="submit">Send message</button></p>
+      </form>
+
+      <!-- Aside: direct contact numbers, driving directions, cancellation policy -->
+      <aside class="info-aside">
+        <h2>Direct contact</h2>
+        <p>Front desk: <a href="tel:+12075550142">(207) 555-0142</a><br>
+        Reservations: <a href="mailto:stay@kestrelcove.example">stay@kestrelcove.example</a><br>
+        Groups: <a href="mailto:groups@kestrelcove.example">groups@kestrelcove.example</a></p>
+        <h2>Getting here</h2>
+        <p>Take Route 1 north to Bluewater Bay, then Ridgeline Road for four miles. The
+        cove entrance is the second gravel drive past the boat launch.</p>
+        <h2>Cancellation policy</h2>
+        <p>Cancel seven days or more before arrival for a full refund of the deposit.
+        Inside seven days the deposit is held as a credit for one year from the arrival
+        date.</p>
+      </aside>
+
+    </section>
+
+    <!-- Section: Outside links a guest may need before travelling -->
+    <section class="page-section">
+      <h2>Before you travel</h2>
+      <p class="section-lead">Three outside sites we point guests to. They open in a new tab and
+      are not part of this resort site.</p>
+      <ul class="external-links">
+        <li><a href="https://www.visitmaine.com/" target="_blank" rel="noopener">Maine Office of Tourism</a>
+        &mdash; statewide trip planning and seasonal events.</li>
+        <li><a href="https://www.weather.gov/" target="_blank" rel="noopener">National Weather Service</a>
+        &mdash; the forecast we check before opening the water activities.</li>
+        <li><a href="https://www.maine.gov/dacf/parks/" target="_blank" rel="noopener">Maine Bureau of Parks and Lands</a>
+        &mdash; trail maps for the state parks around Bluewater Bay.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Shared site footer: resort contact details, front desk hours, quick links -->
+  <footer class="site-footer">
+    <!-- Footer column: Visit us -->
+    <section>
+      <h2>Visit us</h2>
+      <address>
+        Kestrel Cove Lakeside Resort<br>
+        1480 Ridgeline Road<br>
+        Bluewater Bay, ME 04609<br>
+        <a href="tel:+12075550142">(207) 555-0142</a>
+      </address>
+    </section>
+    <!-- Footer column: Front desk hours -->
+    <section>
+      <h2>Front desk hours</h2>
+      <p>Sunday to Thursday: 7:00 a.m. to 10:00 p.m.<br>
+      Friday and Saturday: 7:00 a.m. to midnight</p>
+    </section>
+    <!-- Footer column: Quick links -->
+    <section>
+      <h2>Quick links</h2>
+      <ul>
+        <li><a href="booking.html">Request a reservation</a></li>
+        <li><a href="activities.html">Seasonal activities</a></li>
+        <li><a href="contact.html">Contact guest services</a></li>
+      </ul>
+    </section>
+    <p class="copyright">Copyright 2026 Kestrel Cove Lakeside Resort. Course project for ITC 2400.</p>
+  </footer>
+  <script src="js/validate.js"></script>
+</body>
+</html>

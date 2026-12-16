@@ -1,0 +1,5 @@
+W3C Nu HTML Checker -- gallery.html
+Checked: 2026-12-17 (UTC+8)  Endpoint: https://validator.w3.org/nu/?out=json
+Result: 0 error(s), 0 warning(s)
+
+No errors and no warnings were reported for this document.
