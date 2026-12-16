@@ -2,6 +2,8 @@ KESTREL COVE LAKESIDE RESORT - COURSE PROJECT WEBSITE
 ITC 2400 Signature Assignment
 Author: Zirun Zhou
 Date: December 17, 2026
+Live site: https://wyhtjw.github.io/itc2400-signature-project/
+Repository: https://github.com/wyhtjw/itc2400-signature-project
 
 FILE ORGANIZATION
 -----------------
